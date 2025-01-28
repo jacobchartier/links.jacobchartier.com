@@ -1,0 +1,178 @@
+body {
+    background: linear-gradient(135deg, #ae00ff, #00eeff);
+    bottom: 0;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+main {
+    padding: 130px 15vw 0 15vw;
+
+    aside {
+        background-color: #ffffff;
+        backdrop-filter: blur(10px);
+        border-radius: 7px;
+        
+        position: fixed;
+        overflow-x: hidden;
+        width: 26vw;
+        padding: 20px;
+
+        h1 {
+            font-family: 'Fira Sans';
+            font-size: 30px;
+            font-weight: 900;
+        }
+
+        img {
+            border-radius: 50%;
+            height: 150px;
+            width: 150px;
+        }
+
+        h2 {
+            font-family: 'Fira Sans';
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        p {
+            font-family: 'Fira Sans';
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        a {
+            font-family: 'Fira Sans';
+            font-size: 16px;
+            font-weight: 500;
+            color: #000000;
+            text-decoration: none;
+        }
+    }
+
+    section {
+        background-color: #ffffff;
+        backdrop-filter: blur(10px);
+        border-radius: 7px;
+
+        margin: 0 0 30px 40%;
+        padding: 20px;
+
+        h1 {
+            font-family: 'Fira Sans';
+            font-size: 24px;
+            font-weight: 900;
+            border-bottom: 2px solid #000000;
+        }
+
+        .link-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        a {
+            margin: 10px;
+            padding: 5px 0 15px 0;
+
+            text-decoration: none;
+            color: #000000;
+
+            border-bottom: 1px solid #00000080;
+
+            .icon {
+                max-width: 30px;
+                max-height: fit-content;
+                font-size: 25px;
+                padding: 10px;
+            }
+
+            .text {
+
+                h4 {
+                    font-family: 'Fira Sans';
+                    font-size: 20px;
+                    font-weight: 900;
+                }
+
+                p {
+                    font-family: 'Fira Sans';
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: #1f1e1e;
+                }
+            }
+        }
+
+        a:Last-child {
+            border-bottom: none;
+            padding: 5px 0 0 0;
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    nav {
+        #exit-text {
+            display: none;
+        }
+
+        .link {
+            display: flex !important;
+        }
+    }
+
+    main {
+        padding: 130px 5vw 0 5vw;
+
+        aside {
+            position: relative;
+            margin: 0 0 20px 0;
+            width: auto;
+
+            h1 {
+                font-size: 48px;
+            }
+
+            p {
+                font-size: 30px;
+            }
+        }
+
+        section {
+            margin: 0 0 20px 0;
+
+            h1 {
+                    font-size: 36px;
+            }
+
+            a {
+                .icon {
+                    max-width: 50px;
+                    max-height: fit-content;
+                    font-size: 40px;
+                    padding: 10px;
+                }
+
+                .text {
+                    h4 {
+                        font-size: 34px;
+                    }
+
+                    p {
+                        font-size: 30px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+#linkedin-icon {
+    color: #0077b5;
+}
+
+#github-icon {
+    color: #171515;
+}
