@@ -1,3 +1,8 @@
+:root {
+    --text-color: #ffffff;
+    --background-color: #000000DA;
+}
+
 body {
     background: linear-gradient(135deg, #ae00ff, #00eeff);
     bottom: 0;
@@ -10,8 +15,8 @@ main {
     padding: 130px 15vw 0 15vw;
 
     aside {
-        background-color: #ffffff;
-        backdrop-filter: blur(10px);
+        background-color: var(--background-color);
+        backdrop-filter: blur(20px);
         border-radius: 7px;
         
         position: fixed;
@@ -23,6 +28,7 @@ main {
             font-family: 'Fira Sans';
             font-size: 30px;
             font-weight: 900;
+            color: /*#1f1e1e*/ var(--text-color);
         }
 
         img {
@@ -35,26 +41,28 @@ main {
             font-family: 'Fira Sans';
             font-size: 24px;
             font-weight: 900;
+            color: /*#1f1e1e*/ var(--text-color);
         }
 
         p {
             font-family: 'Fira Sans';
             font-size: 16px;
             font-weight: 500;
+            color: /*#1f1e1e*/ var(--text-color);                                                           
         }
 
         a {
             font-family: 'Fira Sans';
             font-size: 16px;
             font-weight: 500;
-            color: #000000;
+            color: var(--text-color);
             text-decoration: none;
         }
     }
 
     section {
-        background-color: #ffffff;
-        backdrop-filter: blur(10px);
+        background-color: var(--background-color);
+        backdrop-filter: blur(20px);
         border-radius: 7px;
 
         margin: 0 0 30px 40%;
@@ -64,7 +72,8 @@ main {
             font-family: 'Fira Sans';
             font-size: 24px;
             font-weight: 900;
-            border-bottom: 2px solid #000000;
+            color: /*#1f1e1e*/ var(--text-color);
+            border-bottom: 2px solid var(--text-color);
         }
 
         .link-container {
@@ -77,9 +86,9 @@ main {
             padding: 5px 0 15px 0;
 
             text-decoration: none;
-            color: #000000;
+            color: var(--text-color);
 
-            border-bottom: 1px solid #00000080;
+            border-bottom: 1px solid var(--text-color);
 
             .icon {
                 max-width: 30px;
@@ -100,7 +109,7 @@ main {
                     font-family: 'Fira Sans';
                     font-size: 16px;
                     font-weight: 500;
-                    color: #1f1e1e;
+                    color: /*#1f1e1e*/ var(--text-color);
                 }
             }
         }
@@ -174,5 +183,5 @@ main {
 }
 
 #github-icon {
-    color: #171515;
+    color: #ffffff/*#171515*/;
 }
